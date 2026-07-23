@@ -1,0 +1,6 @@
+{
+  "name": "DOMPET DESA",
+  "description": "Aplikasi PWA Simpan Pinjam Koperasi Merah Putih dengan role Admin dan Member.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
