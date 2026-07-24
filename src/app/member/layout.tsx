@@ -1,5 +1,11 @@
 import { ReactNode } from 'react';
 import BottomNav from '@/components/member/BottomNav';
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: 'Member Dashboard - DOMPET DESA',
+  description: 'Dashboard member aplikasi keuangan desa',
+};
 
 export default function MemberLayout({
   children,
