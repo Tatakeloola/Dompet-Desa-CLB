@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import { ReactNode } from 'react';
 import '@/styles/globals.css';
 
@@ -6,8 +6,13 @@ export const metadata: Metadata = {
   title: 'DOMPET DESA - Koperasi Merah Putih',
   description: 'Aplikasi simpan pinjam koperasi desa',
   manifest: '/manifest.json',
+};
+
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  maximumScale: 5,
   themeColor: '#C0392B',
-  viewport: 'width=device-width, initial-scale=1, maximum-scale=5',
 };
 
 export default function RootLayout({
