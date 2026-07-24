@@ -1,8 +1,28 @@
+```
+# Next.js build output
+.next/
+
+# Environment variables
+.env
+.env.local
+.env.*
+
+# Dependencies
 node_modules/
-build/
-dist/
-coverage/
-.DS_Store
+
+# Logs
 *.log
-.env*
-!.env.example
+
+# Editor directories
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+target/
+```

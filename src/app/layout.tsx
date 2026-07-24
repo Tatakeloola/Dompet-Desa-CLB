@@ -8,6 +8,10 @@ export const metadata: Metadata = {
   manifest: '/manifest.json',
   themeColor: '#C0392B',
   viewport: 'width=device-width, initial-scale=1, maximum-scale=5',
+  icons: {
+    icon: '/icon.svg',
+    apple: '/icon.svg',
+  },
 };
 
 export default function RootLayout({
@@ -20,7 +24,8 @@ export default function RootLayout({
       <head>
         <meta name="theme-color" content="#C0392B" />
         <link rel="manifest" href="/manifest.json" />
-        <link rel="apple-touch-icon" href="/icon-192x192.png" />
+        <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+        <link rel="apple-touch-icon" href="/icon.svg" />
       </head>
       <body className="h-screen w-full bg-white">
         {children}
