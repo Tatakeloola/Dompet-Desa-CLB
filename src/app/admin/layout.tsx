@@ -1,5 +1,11 @@
 import { ReactNode } from 'react';
 import Sidebar from '@/components/admin/Sidebar';
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: 'Admin Dashboard - DOMPET DESA',
+  description: 'Dashboard admin aplikasi keuangan desa',
+};
 
 export default function AdminLayout({
   children,
